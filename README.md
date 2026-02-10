@@ -2,6 +2,8 @@
 
 ![Design preview for the 3-column preview card component coding challenge](preview.jpg)
 
+Live Site URL: https://szymonnowicki1.github.io/FRONTEND-MENTOR---3-column-preview-card-component/
+
 Welcome! 👋  
 This project is a solution to the *3-column preview card component* challenge from **Frontend Mentor**.
 
