@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: hsl(0, 0%, 95%);
+}
+.container {
+  display: flex;
+  width: 60%;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 20px;
+}
+.column1 {
+  background-color: hsl(31, 77%, 52%);
+  border-radius: 10px 0 0 10px;
+}
+.column2 {
+  background-color: hsl(184, 100%, 22%);
+}
+.column3 {
+  background-color: hsl(179, 100%, 13%);
+  border-radius: 0 10px 10px 0;
+}
+h1 {
+  margin: 40px;
+  color: white;
+  color: hsl(0, 0%, 95%);
+  font-family: "Big Shoulders Display", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+img {
+  margin-left: 40px;
+}
+.text {
+  padding: 0 40px;
+  color: hsla(0, 0%, 100%, 0.75);
+  font-size: 15px;
+  margin-bottom: 100px;
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+button {
+  width: 50%;
+  padding: 12px 10px;
+  border-radius: 20px;
+  margin: auto 0 15px 40px;
+
+  border: 2px solid hsl(0, 0%, 95%);
+  background-color: hsl(0, 0%, 95%);
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 700;
+}
+.btn1 {
+  color: hsl(31, 77%, 52%);
+}
+.btn2 {
+  color: hsl(184, 100%, 22%);
+}
+
+.btn3 {
+  color: hsl(179, 100%, 13%);
+}
+button:hover {
+  cursor: pointer;
+  border: 2px solid hsl(0, 0%, 95%);
+}
+.btn1:hover {
+  background-color: hsl(31, 77%, 52%);
+  color: hsl(0, 0%, 95%);
+}
+.btn2:hover {
+  background-color: hsl(184, 100%, 22%);
+  color: hsl(0, 0%, 95%);
+}
+.btn3:hover {
+  background-color: hsl(179, 100%, 13%);
+  color: hsl(0, 0%, 95%);
+}
+
+@media (max-width: 1200px) {
+  .container {
+    width: 80%;
+  }
+  .text {
+    font-size: 14px;
+  }
+  button {
+    font-size: 10px;
+    width: 51%;
+  }
+}
+@media (min-width: 601px) and (max-width: 992px) {
+  body {
+  }
+  .container {
+    justify-content: center;
+    width: 70%;
+  }
+}
+@media (max-width: 600px) {
+  body {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  h1,
+  img,
+  button {
+    margin: 10px;
+  }
+  .text {
+    padding: 10px;
+    margin-bottom: 50px;
+  }
+  button {
+  }
+  .column {
+    padding: 20px;
+  }
+  .column1 {
+    border-radius: 10px 10px 0 0;
+  }
+  .column3 {
+    border-radius: 0 0 10px 10px;
+  }
+  .container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 550px) {
+  .container {
+    width: 80%;
+  }
+}
